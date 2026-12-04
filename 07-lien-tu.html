@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Liên từ & Trạng từ liên kết · TOEIC Part 5</title><style>
+:root{--bg:#f6f6fa;--card:#fff;--ink:#1d1d27;--mute:#5d6072;--line:#e3e4ee;
+--n:#2f6fde;--v:#d6453d;--adj:#1f9d57;--adv:#e08a00;--prep:#8a4fd8;--conj:#0f8f9c;--rel:#d6407f;--pro:#5a6acf;--g:#8d92a8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;font-size:16px}
+a{color:var(--theme)}
+nav.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px 10px;white-space:nowrap}
+nav.top a{text-decoration:none;color:var(--mute);font-size:.85em;padding:5px 10px;border-radius:99px;border:1px solid var(--line)}
+nav.top a.on{background:var(--theme);color:#fff;border-color:var(--theme)}
+.hero{background:var(--theme);color:#fff;padding:28px 18px 24px}
+.hero .k{opacity:.85;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{margin:6px 0 6px;font-size:1.65em;line-height:1.25}
+.hero p{margin:0;opacity:.92}
+main{max-width:920px;margin:0 auto;padding:6px 14px 40px}
+h2{margin:30px 0 8px;font-size:1.3em;border-bottom:3px solid var(--theme);padding-bottom:4px}
+h3{margin:18px 0 6px;font-size:1.08em;color:var(--theme)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.eli5{background:#fff8e3;border-left:6px solid #f0b400}
+.trap{background:#fff0ef;border-left:6px solid #d6453d}
+.tip{background:#ecf9f1;border-left:6px solid #1f9d57}
+.fix{background:#eef1ff;border-left:6px solid #4b5bdc}
+.box-t{font-weight:800;margin-bottom:4px}
+.add{display:inline-block;background:#e8ebff;color:#3b49c4;font-size:.68em;font-weight:700;padding:1px 7px;border-radius:99px;vertical-align:middle;margin-left:4px}
+.c{display:inline-block;padding:2px 8px;border-radius:7px;font-weight:700;font-size:.82em;color:#fff;margin:2px 1px;font-family:ui-monospace,Menlo,Consolas,monospace;line-height:1.5}
+.c.n{background:var(--n)}.c.v{background:var(--v)}.c.adj{background:var(--adj)}.c.adv{background:var(--adv)}
+.c.prep{background:var(--prep)}.c.conj{background:var(--conj)}.c.rel{background:var(--rel)}.c.pro{background:var(--pro)}.c.g{background:var(--g)}
+.c.blank{background:#fff;color:var(--ink);border:2px dashed var(--ink)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin:6px 0}
+.arrow{font-weight:800;color:var(--mute);margin:0 4px}
+.tw{overflow-x:auto;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:.92em;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f0f1f8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.mini h4{margin:0 0 4px}
+.feyn{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 4px}
+.feyn div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;font-size:.78em;text-align:center}
+.feyn b{display:block;color:var(--theme);font-size:1.25em}
+@media(max-width:560px){.feyn{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:1.4em}}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opts button{display:block;width:100%;text-align:left;font:inherit;background:#fafaff;border:1.5px solid var(--line);border-radius:9px;padding:8px 10px;margin:5px 0;cursor:pointer;color:var(--ink)}
+.opts button.ok{background:#e1f6e9;border-color:#1f9d57;font-weight:700}
+.opts button.no{background:#fde6e5;border-color:#d6453d;text-decoration:line-through}
+.exp{display:none;margin-top:8px;font-size:.93em;background:#f4f5fb;border-radius:8px;padding:8px 10px}
+.q.done .exp{display:block}
+.scorebar{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.btn{font:inherit;background:var(--theme);color:#fff;border:0;border-radius:9px;padding:8px 14px;cursor:pointer;font-weight:700}
+.btn.ghost{background:#fff;color:var(--theme);border:1.5px solid var(--theme)}
+.pager{max-width:920px;margin:0 auto;padding:0 14px 40px;display:flex;justify-content:space-between;gap:10px}
+.pager a{flex:1;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--ink);font-size:.9em}
+.pager a.r{text-align:right}
+.pyr div{margin:4px auto;color:#fff;border-radius:8px;padding:8px;text-align:center;font-weight:700}
+.scale{height:14px;border-radius:99px;background:linear-gradient(90deg,#1f9d57,#e08a00,#d6453d);margin:8px 0 2px}
+.scale-l{display:flex;justify-content:space-between;font-size:.75em;color:var(--mute)}
+.fc{display:flex;flex-direction:column;gap:6px}
+.fc .node{background:#fff;border:2px solid var(--theme);border-radius:10px;padding:8px 10px}
+.fc .yes{border-color:#1f9d57;background:#effaf3}
+.small{font-size:.88em;color:var(--mute)}
+s{color:#c33}
+select,textarea{font:inherit}
+</style></head>
+<body data-pid="07-lien-tu" style="--theme:#0f8f9c"><nav class="top"><a href="index.html" class="">Bản đồ</a><a href="00-tong-quan.html" class="">⚡ Tổng quan</a><a href="01-tu-loai.html" class="">Từ loại</a><a href="02-danh-tu-dai-tu.html" class="">Danh–Đại từ</a><a href="03-tinh-tu-trang-tu.html" class="">Tính–Trạng từ</a><a href="04-dong-tu-thi.html" class="">Động từ & Thì</a><a href="05-hoa-hop-bi-dong.html" class="">Hòa hợp & Bị động</a><a href="06-gioi-tu.html" class="">Giới từ</a><a href="07-lien-tu.html" class="on">Liên từ</a><a href="08-menh-de-quan-he.html" class="">MĐQH</a><a href="09-ghi-chu-tu-kiem-tra.html" class="">📝 Ghi chú</a></nav>
+<header class="hero"><div class="k">TOEIC Part 5 · Bài 07</div><h1>Liên từ & Trạng từ liên kết</h1><p>Hiểu đơn giản → Lý thuyết gốc → Bẫy đề thi → Tự giảng lại</p></header>
+<main>
+<div class="feyn"><div><b>1</b>Hiểu như trẻ con<br>ví dụ đời thường</div><div><b>2</b>Lý thuyết gốc<br>từ tài liệu Zenlish</div><div><b>3</b>Bẫy & lỗ hổng<br>lỗi hay gặp trong đề</div><div><b>4</b>Tự giảng lại<br>trang 📝 Ghi chú</div></div>
+<div class="card eli5"><div class="box-t">🧒 Hiểu như trẻ con</div>
+Có 3 "anh em" cùng làm nhiệm vụ <b>nối ý</b> nhưng mỗi người chỉ cầm được một loại hàng:
+<ul><li><b class="c prep">prep</b> <b>Giới từ</b> chỉ cầm được <b>danh từ / V-ing</b> → because <b>of</b> the rain</li>
+<li><b class="c conj">conj</b> <b>Liên từ</b> cầm được cả một <b>mệnh đề</b> (S+V) → because <b>it rained</b></li>
+<li><b class="c adv">adv</b> <b>Trạng từ liên kết</b> đứng đầu câu, có <b>dấu phẩy</b>, nối 2 câu độc lập → It rained<b>. Therefore,</b> …</li></ul>
+Nhìn xem <b>sau chỗ trống là gì</b> là biết gọi anh nào!</div>
+
+<h2>🧭 Các bước làm bài Giới – Liên – Trạng</h2>
+<div class="fc">
+<div class="node"><b>B1.</b> Quan sát sau chỗ trống: là N/V-ing, mệnh đề, hay dấu phẩy?</div>
+<div class="node"><b>B2.</b> Quan sát 4 đáp án và loại trừ:<br>
+<div class="flow"><b class="c n">___ + N/V-ing</b><span class="arrow">→</span><b class="c prep">giới từ</b></div>
+<div class="flow"><b class="c v">___ + S + V</b><span class="arrow">→</span><b class="c conj">liên từ</b></div>
+<div class="flow"><b class="c g">___ , + mệnh đề</b><span class="arrow">→</span><b class="c adv">trạng từ liên kết</b></div></div>
+<div class="node yes"><b>B3.</b> Dịch câu, chọn từ đúng nghĩa.</div></div>
+
+<h2>📊 Bảng "3 anh em" cùng nghĩa <span class="add">Bổ sung — tổng hợp từ tài liệu</span></h2>
+<div class="tw"><table>
+<tr><th>Nghĩa</th><th><b class="c prep">Giới từ</b> + N</th><th><b class="c conj">Liên từ</b> + S+V</th><th><b class="c adv">Trạng từ LK</b> , + câu</th></tr>
+<tr><td>Nguyên nhân</td><td>because of, due to, owing to, thanks to</td><td>because, as, since, now that</td><td>— (kết quả: therefore, thus, hence, as a result, consequently)</td></tr>
+<tr><td>Nhượng bộ</td><td>despite, in spite of, notwithstanding</td><td>although, though, even though, even if</td><td>however, nevertheless, nonetheless</td></tr>
+<tr><td>Bổ sung</td><td>in addition to, besides</td><td>and, not only…but also</td><td>moreover, furthermore, in addition, additionally, also, besides</td></tr>
+<tr><td>Thời gian</td><td>prior to, during, following, (before/after)</td><td>when, while, as soon as, once, until, (before/after)</td><td><span class="add">Bổ sung</span> afterwards, meanwhile</td></tr>
+<tr><td>Thay thế</td><td>instead of, rather than</td><td>—</td><td>instead, alternatively</td></tr>
+<tr><td>Điều kiện</td><td><span class="add">Bổ sung</span> in case of</td><td>if, unless, in case, as long as, provided that</td><td>otherwise</td></tr>
+<tr><td>Đối lập</td><td>—</td><td>whereas, while</td><td>on the other hand, in contrast</td></tr>
+</table></div>
+<p class="small">💡 before / after vừa là giới từ vừa là liên từ → đề sẽ không bắt bạn phân biệt chúng bằng loại từ.</p>
+
+<h2>1. Liên từ đẳng lập — FANBOYS (A conj B)</h2>
+<div class="tw"><table>
+<tr><th>Từ</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+<tr><td>For</td><td>vì</td><td>We listen eagerly, for he brought news of the decision.</td></tr>
+<tr><td>And</td><td>và</td><td>The presentation was detailed and practical.</td></tr>
+<tr><td>Nor</td><td>cũng không</td><td>I do not like traveling, nor do I like hanging out.</td></tr>
+<tr><td>But</td><td>nhưng</td><td>Employees must work 5 hours a day, but there are some exceptions.</td></tr>
+<tr><td>Or</td><td>hoặc</td><td>Candidates can interview in person or online.</td></tr>
+<tr><td>Yet</td><td>tuy nhiên</td><td>It's a small room, yet it's surprisingly spacious.</td></tr>
+<tr><td>So</td><td>vì vậy</td><td>Mr. Joseph has performed excellently, so he will be promoted.</td></tr>
+</table></div>
+<div class="card tip">Note: liên từ đẳng lập đứng giữa <b>2 mệnh đề</b> → có <b>dấu phẩy trước</b> liên từ.</div>
+
+<h2>2. Liên từ tương hỗ (cặp đôi)</h2>
+<div class="tw"><table>
+<tr><th>Cặp</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+<tr><td>not only … but (also)</td><td>không những … mà còn</td><td>My partner not only knows Spanish, but she also <b>speaks</b> Japanese fluently.</td></tr>
+<tr><td>both … and</td><td>cả … và (→ V số nhiều)</td><td>Both the shoes and the dress are reasonable.</td></tr>
+<tr><td>either … or</td><td>hoặc … hoặc</td><td>Either he could not come or he did not want to.</td></tr>
+<tr><td>neither … nor</td><td>cả … đều không</td><td>Neither John nor I have finished the report.</td></tr>
+<tr><td>no sooner … than</td><td>vừa mới … thì</td><td>I no sooner came home than my sister went out. <span class="add">Bổ sung</span> Dạng đảo: No sooner had I come home than…</td></tr>
+<tr><td>whether … or (not)</td><td>liệu … hay</td><td>…whether they are easy or difficult.</td></tr>
+</table></div>
+<div class="card trap"><div class="box-t">⚠️ Bẫy cặp đôi</div>Đề hay cho vế đầu, bắt chọn vế sau: <b>both → and</b>, <b>either → or</b>, <b>neither → nor</b>, <b>not only → but also</b>, <b>no sooner → than</b>, <b>whether → or</b>. Đừng ghép chéo!</div>
+
+<h2>3. Liên từ chính phụ (nối mệnh đề chính với mệnh đề phụ)</h2>
+<div class="card"><div class="flow"><b class="c v">MĐ chính</b><b class="c conj">LTCP</b><b class="c v">MĐ phụ</b></div><div class="flow"><b class="c conj">LTCP</b><b class="c v">MĐ phụ ,</b><b class="c v">MĐ chính</b></div></div>
+<div class="tw"><table>
+<tr><th>Nhóm</th><th>Liên từ</th><th>Ví dụ</th></tr>
+<tr><td>Thời gian</td><td>when = as (khi) · whenever (bất cứ khi nào) · while (trong khi) · as soon as (ngay khi) · once (một khi) · after >< before · until = till · since (kể từ khi)</td><td>As soon as the final report is approved, it will be distributed… · Once you register online, you will receive…</td></tr>
+<tr><td>Điều kiện</td><td>if · unless = if not · in case (trong trường hợp) · as long as = so long as = provided (that) = providing (that) (miễn là) · assuming that (giả sử)</td><td>You won't receive the refund unless you provide the receipt. · Employees may work from home as long as they maintain communication.</td></tr>
+<tr><td>Nguyên nhân</td><td>because = as = since · now that (vì giờ đây)</td><td>Now that the new system is installed, employees can access data faster.</td></tr>
+<tr><td>Mục đích</td><td>so that = in order that (để mà)</td><td>…training programs so that employees can improve their skills.</td></tr>
+<tr><td>Nhượng bộ</td><td>although = though = even though (mặc dù) · even if (thậm chí nếu) · whereas (trái lại, trong khi đó)</td><td>Although the design was expensive, it improved user satisfaction.</td></tr>
+<tr><td>Cách thức</td><td>as if = as though (cứ như thể)</td><td>He talks as if he knew everything.</td></tr>
+</table></div>
+<div class="card trap"><div class="box-t">⚠️ Bẫy</div><ul>
+<li><b>unless</b> đã mang nghĩa phủ định → không thêm "not" nữa.</li>
+<li><b>in case</b> + mệnh đề ≠ <b>in case of</b> + N.</li>
+<li>Sau liên từ thời gian dùng <b>hiện tại đơn</b> thay cho tương lai (xem <a href="04-dong-tu-thi.html">trang Thì</a>).</li></ul></div>
+
+<h2>4. Trạng từ liên kết</h2>
+<div class="card">Là các từ/cụm từ nối <b>hai mệnh đề độc lập</b> hoặc <b>hai câu riêng biệt</b>. Vị trí:
+<div class="flow"><b class="c adv">Adv LK ,</b><b class="c v">mệnh đề</b></div>
+<div class="flow"><b class="c v">Mệnh đề ;</b><b class="c adv">adv LK ,</b><b class="c v">mệnh đề</b></div></div>
+<div class="tw"><table>
+<tr><th>Nhóm</th><th>Từ</th></tr>
+<tr><td>Nguyên nhân – kết quả</td><td>therefore = thus = hence (vì vậy) · as a result (kết quả là) · consequently (do đó) · otherwise (nếu không thì)</td></tr>
+<tr><td>Đối lập / tương phản</td><td>however = nevertheless = nonetheless (tuy nhiên) · on the other hand (mặt khác) · in contrast / on the contrary (trái lại)</td></tr>
+<tr><td>Bổ sung thông tin</td><td>moreover, furthermore (hơn nữa) · in addition (ngoài ra) · additionally · also · besides</td></tr>
+<tr><td>Ví dụ, minh họa</td><td>for example, for instance (chẳng hạn) · namely (cụ thể là)</td></tr>
+<tr><td>Kết luận, tóm tắt</td><td>in conclusion · to sum up · overall</td></tr>
+<tr><td>Thay thế / lựa chọn</td><td>instead (thay vào đó) · alternatively (hoặc là)</td></tr>
+</table></div>
+
+<h2>🎯 Luyện nhanh kiểu Part 5</h2><p class="small">Bấm chọn đáp án — giải thích hiện ra ngay. Điểm được lưu để trang Ghi chú tổng hợp.</p>
+<div class="q" data-ans="B"><p>1. ___ the budget was limited, the team completed the project successfully.</p><div class="opts"><button data-k="A">(A) Despite</button><button data-k="B">(B) Although</button><button data-k="C">(C) However</button><button data-k="D">(D) Because of</button></div><div class="exp">✅ <b>Đáp án B.</b> Sau là mệnh đề + nghĩa nhượng bộ → liên từ <b>Although</b>.</div></div>
+<div class="q" data-ans="C"><p>2. The flight was delayed. ___, we missed our connecting flight.</p><div class="opts"><button data-k="A">(A) Because</button><button data-k="B">(B) Although</button><button data-k="C">(C) As a result</button><button data-k="D">(D) Due to</button></div><div class="exp">✅ <b>Đáp án C.</b> Đầu câu + dấu phẩy → trạng từ liên kết; nghĩa kết quả → <b>As a result</b>.</div></div>
+<div class="q" data-ans="A"><p>3. You may leave early ___ you finish all of your tasks.</p><div class="opts"><button data-k="A">(A) as long as</button><button data-k="B">(B) unless</button><button data-k="C">(C) in spite of</button><button data-k="D">(D) whereas</button></div><div class="exp">✅ <b>Đáp án A.</b> Mệnh đề + nghĩa 'miễn là' → <b>as long as</b>.</div></div>
+<div class="q" data-ans="A"><p>4. Bring an umbrella ___ it rains this afternoon.</p><div class="opts"><button data-k="A">(A) in case</button><button data-k="B">(B) in case of</button><button data-k="C">(C) otherwise</button><button data-k="D">(D) so that</button></div><div class="exp">✅ <b>Đáp án A.</b> + mệnh đề (it rains) → <b>in case</b>. In case of + N.</div></div>
+<div class="q" data-ans="A"><p>5. The northern branch focuses on sales, ___ the southern branch handles logistics.</p><div class="opts"><button data-k="A">(A) whereas</button><button data-k="B">(B) despite</button><button data-k="C">(C) therefore</button><button data-k="D">(D) because of</button></div><div class="exp">✅ <b>Đáp án A.</b> Hai mệnh đề đối lập → <b>whereas</b>.</div></div>
+<div class="q" data-ans="C"><p>6. Neither the director ___ his assistant attended the meeting.</p><div class="opts"><button data-k="A">(A) or</button><button data-k="B">(B) and</button><button data-k="C">(C) nor</button><button data-k="D">(D) but</button></div><div class="exp">✅ <b>Đáp án C.</b> Neither … <b>nor</b>.</div></div>
+<div class="q" data-ans="A"><p>7. Please submit the form by Friday; ___, your request will not be processed.</p><div class="opts"><button data-k="A">(A) otherwise</button><button data-k="B">(B) unless</button><button data-k="C">(C) although</button><button data-k="D">(D) moreover</button></div><div class="exp">✅ <b>Đáp án A.</b> ; + adv LK + , → <b>otherwise</b> (nếu không thì).</div></div>
+<div class="scorebar"><span id="score"></span><button class="btn ghost" id="reset">Làm lại</button></div>
+<div class="card tip"><div class="box-t">🧠 Bước 4 Feynman — tự giảng lại</div>Đóng trang này lại, mở <a href="09-ghi-chu-tu-kiem-tra.html">📝 Ghi chú tự kiểm tra</a> và viết lại bằng lời của bạn. Chỗ nào bạn viết bị ngập ngừng = chỗ đó là lỗ hổng, quay lại đọc đúng mục đó.</div>
+</main><footer class="pager"><a href="06-gioi-tu.html">← Giới từ & Cụm giới từ</a><a class="r" href="08-menh-de-quan-he.html">Mệnh đề quan hệ & Rút gọn →</a></footer><script>
+(function(){
+var pid=document.body.getAttribute('data-pid');
+var qs=document.querySelectorAll('.q');var tot=qs.length,ok=0,done=0;
+var sb=document.getElementById('score');
+function show(){if(sb)sb.textContent='Đúng '+ok+'/'+done+' · tổng '+tot+' câu';}
+function save(){try{localStorage.setItem('p5quiz-'+pid,JSON.stringify({ok:ok,done:done,tot:tot}))}catch(e){}}
+qs.forEach(function(q){q.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
+ if(q.classList.contains('done'))return;q.classList.add('done');done++;var a=q.getAttribute('data-ans');
+ if(b.getAttribute('data-k')===a){b.classList.add('ok');ok++}else{b.classList.add('no');var r=q.querySelector('[data-k="'+a+'"]');if(r)r.classList.add('ok')}
+ show();save();});});});
+var rs=document.getElementById('reset');
+if(rs)rs.addEventListener('click',function(){qs.forEach(function(q){q.classList.remove('done');q.querySelectorAll('button').forEach(function(b){b.classList.remove('ok','no')})});ok=0;done=0;show();});
+show();
+})();
+</script></body></html>

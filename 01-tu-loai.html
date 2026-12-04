@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tổng quan 7 từ loại & câu từ loại · TOEIC Part 5</title><style>
+:root{--bg:#f6f6fa;--card:#fff;--ink:#1d1d27;--mute:#5d6072;--line:#e3e4ee;
+--n:#2f6fde;--v:#d6453d;--adj:#1f9d57;--adv:#e08a00;--prep:#8a4fd8;--conj:#0f8f9c;--rel:#d6407f;--pro:#5a6acf;--g:#8d92a8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;font-size:16px}
+a{color:var(--theme)}
+nav.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px 10px;white-space:nowrap}
+nav.top a{text-decoration:none;color:var(--mute);font-size:.85em;padding:5px 10px;border-radius:99px;border:1px solid var(--line)}
+nav.top a.on{background:var(--theme);color:#fff;border-color:var(--theme)}
+.hero{background:var(--theme);color:#fff;padding:28px 18px 24px}
+.hero .k{opacity:.85;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{margin:6px 0 6px;font-size:1.65em;line-height:1.25}
+.hero p{margin:0;opacity:.92}
+main{max-width:920px;margin:0 auto;padding:6px 14px 40px}
+h2{margin:30px 0 8px;font-size:1.3em;border-bottom:3px solid var(--theme);padding-bottom:4px}
+h3{margin:18px 0 6px;font-size:1.08em;color:var(--theme)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.eli5{background:#fff8e3;border-left:6px solid #f0b400}
+.trap{background:#fff0ef;border-left:6px solid #d6453d}
+.tip{background:#ecf9f1;border-left:6px solid #1f9d57}
+.fix{background:#eef1ff;border-left:6px solid #4b5bdc}
+.box-t{font-weight:800;margin-bottom:4px}
+.add{display:inline-block;background:#e8ebff;color:#3b49c4;font-size:.68em;font-weight:700;padding:1px 7px;border-radius:99px;vertical-align:middle;margin-left:4px}
+.c{display:inline-block;padding:2px 8px;border-radius:7px;font-weight:700;font-size:.82em;color:#fff;margin:2px 1px;font-family:ui-monospace,Menlo,Consolas,monospace;line-height:1.5}
+.c.n{background:var(--n)}.c.v{background:var(--v)}.c.adj{background:var(--adj)}.c.adv{background:var(--adv)}
+.c.prep{background:var(--prep)}.c.conj{background:var(--conj)}.c.rel{background:var(--rel)}.c.pro{background:var(--pro)}.c.g{background:var(--g)}
+.c.blank{background:#fff;color:var(--ink);border:2px dashed var(--ink)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin:6px 0}
+.arrow{font-weight:800;color:var(--mute);margin:0 4px}
+.tw{overflow-x:auto;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:.92em;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f0f1f8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.mini h4{margin:0 0 4px}
+.feyn{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 4px}
+.feyn div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;font-size:.78em;text-align:center}
+.feyn b{display:block;color:var(--theme);font-size:1.25em}
+@media(max-width:560px){.feyn{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:1.4em}}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opts button{display:block;width:100%;text-align:left;font:inherit;background:#fafaff;border:1.5px solid var(--line);border-radius:9px;padding:8px 10px;margin:5px 0;cursor:pointer;color:var(--ink)}
+.opts button.ok{background:#e1f6e9;border-color:#1f9d57;font-weight:700}
+.opts button.no{background:#fde6e5;border-color:#d6453d;text-decoration:line-through}
+.exp{display:none;margin-top:8px;font-size:.93em;background:#f4f5fb;border-radius:8px;padding:8px 10px}
+.q.done .exp{display:block}
+.scorebar{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.btn{font:inherit;background:var(--theme);color:#fff;border:0;border-radius:9px;padding:8px 14px;cursor:pointer;font-weight:700}
+.btn.ghost{background:#fff;color:var(--theme);border:1.5px solid var(--theme)}
+.pager{max-width:920px;margin:0 auto;padding:0 14px 40px;display:flex;justify-content:space-between;gap:10px}
+.pager a{flex:1;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--ink);font-size:.9em}
+.pager a.r{text-align:right}
+.pyr div{margin:4px auto;color:#fff;border-radius:8px;padding:8px;text-align:center;font-weight:700}
+.scale{height:14px;border-radius:99px;background:linear-gradient(90deg,#1f9d57,#e08a00,#d6453d);margin:8px 0 2px}
+.scale-l{display:flex;justify-content:space-between;font-size:.75em;color:var(--mute)}
+.fc{display:flex;flex-direction:column;gap:6px}
+.fc .node{background:#fff;border:2px solid var(--theme);border-radius:10px;padding:8px 10px}
+.fc .yes{border-color:#1f9d57;background:#effaf3}
+.small{font-size:.88em;color:var(--mute)}
+s{color:#c33}
+select,textarea{font:inherit}
+</style></head>
+<body data-pid="01-tu-loai" style="--theme:#4b5bdc"><nav class="top"><a href="index.html" class="">Bản đồ</a><a href="00-tong-quan.html" class="">⚡ Tổng quan</a><a href="01-tu-loai.html" class="on">Từ loại</a><a href="02-danh-tu-dai-tu.html" class="">Danh–Đại từ</a><a href="03-tinh-tu-trang-tu.html" class="">Tính–Trạng từ</a><a href="04-dong-tu-thi.html" class="">Động từ & Thì</a><a href="05-hoa-hop-bi-dong.html" class="">Hòa hợp & Bị động</a><a href="06-gioi-tu.html" class="">Giới từ</a><a href="07-lien-tu.html" class="">Liên từ</a><a href="08-menh-de-quan-he.html" class="">MĐQH</a><a href="09-ghi-chu-tu-kiem-tra.html" class="">📝 Ghi chú</a></nav>
+<header class="hero"><div class="k">TOEIC Part 5 · Bài 01</div><h1>Tổng quan 7 từ loại & câu từ loại</h1><p>Hiểu đơn giản → Lý thuyết gốc → Bẫy đề thi → Tự giảng lại</p></header>
+<main>
+<div class="feyn"><div><b>1</b>Hiểu như trẻ con<br>ví dụ đời thường</div><div><b>2</b>Lý thuyết gốc<br>từ tài liệu Zenlish</div><div><b>3</b>Bẫy & lỗ hổng<br>lỗi hay gặp trong đề</div><div><b>4</b>Tự giảng lại<br>trang 📝 Ghi chú</div></div>
+<div class="card eli5"><div class="box-t">🧒 Hiểu như trẻ con</div>
+Câu tiếng Anh giống một <b>đoàn tàu</b>. Mỗi toa có ghế dành riêng:
+<ul><li><b class="c n">N</b> toa chở <b>người/vật</b> (ai? cái gì?)</li>
+<li><b class="c v">V</b> đầu máy — <b>hành động</b>, không có nó tàu không chạy</li>
+<li><b class="c adj">adj</b> <b>quần áo</b> mặc cho danh từ (đẹp, đắt, mới…)</li>
+<li><b class="c adv">adv</b> <b>gia vị</b> rắc lên mọi thứ <i>trừ</i> danh từ (nhanh, rất, cẩn thận…)</li>
+<li><b class="c pro">pro</b> <b>biệt danh</b> thay cho danh từ để khỏi lặp</li>
+<li><b class="c prep">prep</b> <b class="c conj">conj</b> <b>khớp nối</b> giữa các toa</li></ul>
+Part 5 hỏi: <b>"ghế trống này dành cho toa nào?"</b></div>
+
+<h2>1. Bảy từ loại — khái niệm & vị trí</h2>
+<div class="tw"><table>
+<tr><th>Từ loại</th><th>Khái niệm</th><th>Vị trí điển hình</th><th>Ví dụ</th></tr>
+<tr><td><b class="c v">V</b> Động từ</td><td>Chỉ hành động/trạng thái, chia theo thì</td><td>Sau chủ ngữ; Modal + V0</td><td>He <b>goes</b> to school every day.</td></tr>
+<tr><td><b class="c n">N</b> Danh từ</td><td>Chỉ người, vật, sự việc, hiện tượng</td><td>Làm S; sau HĐT; sau sở hữu cách; sau ngoại V; sau giới từ; N + N</td><td>my expensive <b>car</b></td></tr>
+<tr><td><b class="c pro">pro</b> Đại từ</td><td>Thay thế danh từ, tránh lặp</td><td>Giống danh từ</td><td>I, me, my, mine, myself</td></tr>
+<tr><td><b class="c adj">adj</b> Tính từ</td><td>Mô tả trạng thái, bản chất của người/vật</td><td>Trước N; sau adv; sau linking V; find/make/keep + O + adj</td><td>This girl looks <b>beautiful</b>.</td></tr>
+<tr><td><b class="c adv">adv</b> Trạng từ</td><td>Bổ nghĩa cho mọi từ loại <b>trừ danh từ</b></td><td>Trước/sau V; trước adj; trước adv; đầu câu</td><td>a <b>very</b> expensive car</td></tr>
+<tr><td><b class="c prep">prep</b> Giới từ</td><td>Nối danh từ với thành phần khác</td><td>Prep + N/V-ing</td><td>He is looking <b>at</b> the picture.</td></tr>
+<tr><td><b class="c conj">conj</b> Liên từ</td><td>Nối từ–từ, cụm–cụm, mệnh đề–mệnh đề</td><td>Conj + mệnh đề (S+V)</td><td>because, although, when, and…</td></tr>
+</table></div>
+
+<h2>2. Sơ đồ "toa tàu" — cấu trúc từ loại trong câu</h2>
+<div class="card">
+<div class="small">Cơ bản</div>
+<div class="flow"><b class="c n">S</b><b class="c v">V</b><b class="c n">O</b></div>
+<div class="small">Có 2 động từ (V2 sau bài V: to V / V-ing)</div>
+<div class="flow"><b class="c n">S</b><b class="c v">V1</b><b class="c v">V2</b><b class="c n">O</b></div>
+<div class="small">Mở rộng cụm danh từ ở cả 2 đầu</div>
+<div class="flow"><b class="c g">HĐT</b><b class="c adv">adv</b><b class="c adj">adj</b><b class="c n">N</b><b class="c v">V1</b><b class="c v">V2</b><b class="c g">HĐT</b><b class="c adv">adv</b><b class="c adj">adj</b><b class="c n">N</b></div>
+<div class="small">Đầy đủ nhất</div>
+<div class="flow"><b class="c adv">Adv,</b><b class="c g">HĐT</b><b class="c adv">adv</b><b class="c adj">adj</b><b class="c n">N</b><b class="c adv">adv</b><b class="c v">V1</b><b class="c adv">adv</b><b class="c v">V2</b><b class="c g">HĐT</b><b class="c adv">adv</b><b class="c adj">adj</b><b class="c n">N</b><b class="c adv">adv</b></div>
+<p class="small">👉 Nhìn sơ đồ: <b>adj luôn "dính" vào N</b>, còn adv có thể chen ở gần như mọi chỗ khác.</p>
+</div>
+
+<h2>3. 🔎 Công cụ dò chỗ trống</h2>
+<div class="card">
+<label><b>Ngay trước/sau chỗ trống là gì?</b></label><br>
+<select id="slot" style="width:100%;padding:8px;margin:6px 0;border-radius:8px">
+<option value="">— chọn —</option>
+<option value="a">HĐT (a/the/my/this/many…) ___ N</option>
+<option value="b">HĐT ___ (cuối cụm, sau là V/prep/conj)</option>
+<option value="c">Linking V (be/seem/look/become…) ___</option>
+<option value="d">Ngoại V ___ (cần tân ngữ)</option>
+<option value="e">Giới từ ___</option>
+<option value="f">S ___ V (giữa chủ ngữ và động từ)</option>
+<option value="g">S + V + O ___ (cuối câu, câu đã đủ)</option>
+<option value="h">___ adj (trước tính từ)</option>
+<option value="i">be ___ V-ed / have ___ V-ed</option>
+<option value="j">find/make/keep/consider + O ___</option>
+<option value="k">Đầu câu ___ , (có dấu phẩy)</option>
+<option value="l">N ___ (sau N, trước prep/V) — cụm N đặc biệt</option>
+</select>
+<div id="slotOut" class="card tip" style="display:none;margin:6px 0 0"></div>
+</div>
+
+<h2>4. Các bước làm câu từ loại</h2>
+<div class="card">
+<b>Dấu hiệu:</b> 4 đáp án là 4 từ loại khác nhau, cùng 1 gốc từ.<br>
+<b>B1:</b> Xác định từ loại phía trước & sau chỗ trống. Nếu phía trước là V:
+<div class="flow"><b class="c v">linking V</b><span class="arrow">→</span><b class="c adj">adj / N</b></div>
+<div class="flow"><b class="c v">ngoại V</b><span class="arrow">→</span><b class="c n">O (N)</b></div>
+<div class="flow"><b class="c v">nội V</b><span class="arrow">→</span><b class="c adv">adv</b></div>
+<span class="small">(Muốn phân biệt ngoại/nội → dịch V xem có "kèm ai/cái gì" không.)</span><br>
+<b>B2:</b> Xác định từ loại cần điền.<br>
+<b>B3:</b> Nhìn đuôi đáp án, chọn từ có đuôi đúng từ loại. Phân biệt N chỉ người/vật bằng nghĩa của V. Cụm N kết thúc trước prep/conj.
+</div>
+<div class="card fix"><div class="box-t">Ví dụ trong tài liệu</div>
+Eighty percent of drivers surveyed said they would consider buying a vehicle that runs on ___.<br>
+(A) electricity (B) electrically (C) electricians (D) electrify<br>
+<div class="flow"><b class="c v">runs</b><b class="c prep">on</b><b class="c blank">___</b><b class="c g">.</b></div>
+→ Sau giới từ cần <b>N</b> → loại B (adv), D (V). Xe chạy bằng <i>điện</i> (vật), không phải bằng <i>thợ điện</i> (người) → <b>(A) electricity</b>.</div>
+
+<div class="card trap"><div class="box-t">⚠️ Bẫy hay gặp</div>
+<ul><li>Danh từ đếm được số ít <b>không đứng một mình</b>: "<s>She bought book</s>" → a book / the book.</li>
+<li>Có 2 danh từ trong đáp án (người & vật): chọn bằng <b>nghĩa</b>, ví dụ <i>attend → attendees</i> (người), <i>attendance</i> (sự tham dự).</li>
+<li>Câu đã đủ S + V + O mà còn chỗ trống ở cuối → gần như chắc chắn là <b>adv</b>.</li></ul></div>
+
+<h2>🎯 Luyện nhanh kiểu Part 5</h2><p class="small">Bấm chọn đáp án — giải thích hiện ra ngay. Điểm được lưu để trang Ghi chú tổng hợp.</p>
+<div class="q" data-ans="B"><p>1. The marketing team gave a very ___ presentation at the conference.</p><div class="opts"><button data-k="A">(A) impress</button><button data-k="B">(B) impressive</button><button data-k="C">(C) impressively</button><button data-k="D">(D) impression</button></div><div class="exp">✅ <b>Đáp án B.</b> a (HĐT) + very (adv) + ___ + presentation (N) → cần adj: <b>impressive</b>.</div></div>
+<div class="q" data-ans="B"><p>2. Ms. Kim ___ reviewed the contract before signing it.</p><div class="opts"><button data-k="A">(A) careful</button><button data-k="B">(B) carefully</button><button data-k="C">(C) care</button><button data-k="D">(D) carefulness</button></div><div class="exp">✅ <b>Đáp án B.</b> S + ___ + V → adv bổ nghĩa cho V reviewed: <b>carefully</b>.</div></div>
+<div class="q" data-ans="C"><p>3. All ___ must register at the front desk upon arrival.</p><div class="opts"><button data-k="A">(A) visit</button><button data-k="B">(B) visiting</button><button data-k="C">(C) visitors</button><button data-k="D">(D) visited</button></div><div class="exp">✅ <b>Đáp án C.</b> All + N số nhiều; người mới 'register' được → <b>visitors</b>.</div></div>
+<div class="q" data-ans="B"><p>4. The new software makes the ordering process more ___.</p><div class="opts"><button data-k="A">(A) efficiency</button><button data-k="B">(B) efficient</button><button data-k="C">(C) efficiently</button><button data-k="D">(D) efficiencies</button></div><div class="exp">✅ <b>Đáp án B.</b> make + O + adj (more + adj) → <b>efficient</b>.</div></div>
+<div class="q" data-ans="B"><p>5. The company celebrated the ___ of its new branch in Da Nang.</p><div class="opts"><button data-k="A">(A) open</button><button data-k="B">(B) opening</button><button data-k="C">(C) opened</button><button data-k="D">(D) opens</button></div><div class="exp">✅ <b>Đáp án B.</b> the ___ of → cần N. <i>opening</i> = sự khai trương (danh từ đuôi -ing đặc biệt).</div></div>
+<div class="scorebar"><span id="score"></span><button class="btn ghost" id="reset">Làm lại</button></div>
+<div class="card tip"><div class="box-t">🧠 Bước 4 Feynman — tự giảng lại</div>Đóng trang này lại, mở <a href="09-ghi-chu-tu-kiem-tra.html">📝 Ghi chú tự kiểm tra</a> và viết lại bằng lời của bạn. Chỗ nào bạn viết bị ngập ngừng = chỗ đó là lỗ hổng, quay lại đọc đúng mục đó.</div>
+<script>
+(function(){var m={
+a:"Cần <b>adj</b> (nếu sau là N): HĐT + adj + N. Ví dụ: a <u>reliable</u> supplier.",
+b:"Cần <b>N</b>: HĐT + (adj) + N. Ví dụ: the <u>approval</u> of the board.",
+c:"Cần <b>adj</b> (ưu tiên) hoặc N: linking V + adj/N. Ví dụ: The plan seems <u>effective</u>.",
+d:"Cần <b>N / đại từ tân ngữ</b>: ngoại V + O. Ví dụ: make a <u>decision</u>.",
+e:"Cần <b>N / V-ing / đại từ tân ngữ</b>: prep + N/V-ing. Ví dụ: for <u>approval</u>, by <u>changing</u>.",
+f:"Cần <b>adv</b>: S + adv + V. Ví dụ: She <u>quickly</u> responded.",
+g:"Cần <b>adv</b>: câu đã đủ thành phần. Ví dụ: He finished the task <u>successfully</u>.",
+h:"Cần <b>adv</b>: adv + adj. Ví dụ: <u>extremely</u> popular.",
+i:"Cần <b>adv</b> chen giữa trợ động từ và V. Ví dụ: has been <u>successfully</u> completed.",
+j:"Cần <b>adj</b>: find/make/keep/consider + O + adj. Ví dụ: keep the room <u>clean</u>.",
+k:"Cần <b>adv</b> bổ nghĩa cả câu (hoặc trạng từ liên kết). Ví dụ: <u>Unfortunately</u>, the event was cancelled.",
+l:"Cần <b>N</b> tạo cụm N + N. Ví dụ: production <u>plant</u>, communication <u>skills</u>."};
+var s=document.getElementById('slot'),o=document.getElementById('slotOut');
+s.addEventListener('change',function(){if(!s.value){o.style.display='none';return}o.innerHTML=m[s.value];o.style.display='block';});})();
+</script>
+</main><footer class="pager"><a href="00-tong-quan.html">← Tổng quan Part 5 trên 1 trang</a><a class="r" href="02-danh-tu-dai-tu.html">Danh từ & Đại từ →</a></footer><script>
+(function(){
+var pid=document.body.getAttribute('data-pid');
+var qs=document.querySelectorAll('.q');var tot=qs.length,ok=0,done=0;
+var sb=document.getElementById('score');
+function show(){if(sb)sb.textContent='Đúng '+ok+'/'+done+' · tổng '+tot+' câu';}
+function save(){try{localStorage.setItem('p5quiz-'+pid,JSON.stringify({ok:ok,done:done,tot:tot}))}catch(e){}}
+qs.forEach(function(q){q.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
+ if(q.classList.contains('done'))return;q.classList.add('done');done++;var a=q.getAttribute('data-ans');
+ if(b.getAttribute('data-k')===a){b.classList.add('ok');ok++}else{b.classList.add('no');var r=q.querySelector('[data-k="'+a+'"]');if(r)r.classList.add('ok')}
+ show();save();});});});
+var rs=document.getElementById('reset');
+if(rs)rs.addEventListener('click',function(){qs.forEach(function(q){q.classList.remove('done');q.querySelectorAll('button').forEach(function(b){b.classList.remove('ok','no')})});ok=0;done=0;show();});
+show();
+})();
+</script></body></html>

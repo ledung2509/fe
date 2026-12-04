@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hòa hợp S–V, câu bị động & 5 bước chia động từ · TOEIC Part 5</title><style>
+:root{--bg:#f6f6fa;--card:#fff;--ink:#1d1d27;--mute:#5d6072;--line:#e3e4ee;
+--n:#2f6fde;--v:#d6453d;--adj:#1f9d57;--adv:#e08a00;--prep:#8a4fd8;--conj:#0f8f9c;--rel:#d6407f;--pro:#5a6acf;--g:#8d92a8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;font-size:16px}
+a{color:var(--theme)}
+nav.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px 10px;white-space:nowrap}
+nav.top a{text-decoration:none;color:var(--mute);font-size:.85em;padding:5px 10px;border-radius:99px;border:1px solid var(--line)}
+nav.top a.on{background:var(--theme);color:#fff;border-color:var(--theme)}
+.hero{background:var(--theme);color:#fff;padding:28px 18px 24px}
+.hero .k{opacity:.85;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{margin:6px 0 6px;font-size:1.65em;line-height:1.25}
+.hero p{margin:0;opacity:.92}
+main{max-width:920px;margin:0 auto;padding:6px 14px 40px}
+h2{margin:30px 0 8px;font-size:1.3em;border-bottom:3px solid var(--theme);padding-bottom:4px}
+h3{margin:18px 0 6px;font-size:1.08em;color:var(--theme)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.eli5{background:#fff8e3;border-left:6px solid #f0b400}
+.trap{background:#fff0ef;border-left:6px solid #d6453d}
+.tip{background:#ecf9f1;border-left:6px solid #1f9d57}
+.fix{background:#eef1ff;border-left:6px solid #4b5bdc}
+.box-t{font-weight:800;margin-bottom:4px}
+.add{display:inline-block;background:#e8ebff;color:#3b49c4;font-size:.68em;font-weight:700;padding:1px 7px;border-radius:99px;vertical-align:middle;margin-left:4px}
+.c{display:inline-block;padding:2px 8px;border-radius:7px;font-weight:700;font-size:.82em;color:#fff;margin:2px 1px;font-family:ui-monospace,Menlo,Consolas,monospace;line-height:1.5}
+.c.n{background:var(--n)}.c.v{background:var(--v)}.c.adj{background:var(--adj)}.c.adv{background:var(--adv)}
+.c.prep{background:var(--prep)}.c.conj{background:var(--conj)}.c.rel{background:var(--rel)}.c.pro{background:var(--pro)}.c.g{background:var(--g)}
+.c.blank{background:#fff;color:var(--ink);border:2px dashed var(--ink)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin:6px 0}
+.arrow{font-weight:800;color:var(--mute);margin:0 4px}
+.tw{overflow-x:auto;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:.92em;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f0f1f8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.mini h4{margin:0 0 4px}
+.feyn{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 4px}
+.feyn div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;font-size:.78em;text-align:center}
+.feyn b{display:block;color:var(--theme);font-size:1.25em}
+@media(max-width:560px){.feyn{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:1.4em}}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opts button{display:block;width:100%;text-align:left;font:inherit;background:#fafaff;border:1.5px solid var(--line);border-radius:9px;padding:8px 10px;margin:5px 0;cursor:pointer;color:var(--ink)}
+.opts button.ok{background:#e1f6e9;border-color:#1f9d57;font-weight:700}
+.opts button.no{background:#fde6e5;border-color:#d6453d;text-decoration:line-through}
+.exp{display:none;margin-top:8px;font-size:.93em;background:#f4f5fb;border-radius:8px;padding:8px 10px}
+.q.done .exp{display:block}
+.scorebar{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.btn{font:inherit;background:var(--theme);color:#fff;border:0;border-radius:9px;padding:8px 14px;cursor:pointer;font-weight:700}
+.btn.ghost{background:#fff;color:var(--theme);border:1.5px solid var(--theme)}
+.pager{max-width:920px;margin:0 auto;padding:0 14px 40px;display:flex;justify-content:space-between;gap:10px}
+.pager a{flex:1;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--ink);font-size:.9em}
+.pager a.r{text-align:right}
+.pyr div{margin:4px auto;color:#fff;border-radius:8px;padding:8px;text-align:center;font-weight:700}
+.scale{height:14px;border-radius:99px;background:linear-gradient(90deg,#1f9d57,#e08a00,#d6453d);margin:8px 0 2px}
+.scale-l{display:flex;justify-content:space-between;font-size:.75em;color:var(--mute)}
+.fc{display:flex;flex-direction:column;gap:6px}
+.fc .node{background:#fff;border:2px solid var(--theme);border-radius:10px;padding:8px 10px}
+.fc .yes{border-color:#1f9d57;background:#effaf3}
+.small{font-size:.88em;color:var(--mute)}
+s{color:#c33}
+select,textarea{font:inherit}
+</style></head>
+<body data-pid="05-hoa-hop-bi-dong" style="--theme:#b8322b"><nav class="top"><a href="index.html" class="">Bản đồ</a><a href="00-tong-quan.html" class="">⚡ Tổng quan</a><a href="01-tu-loai.html" class="">Từ loại</a><a href="02-danh-tu-dai-tu.html" class="">Danh–Đại từ</a><a href="03-tinh-tu-trang-tu.html" class="">Tính–Trạng từ</a><a href="04-dong-tu-thi.html" class="">Động từ & Thì</a><a href="05-hoa-hop-bi-dong.html" class="on">Hòa hợp & Bị động</a><a href="06-gioi-tu.html" class="">Giới từ</a><a href="07-lien-tu.html" class="">Liên từ</a><a href="08-menh-de-quan-he.html" class="">MĐQH</a><a href="09-ghi-chu-tu-kiem-tra.html" class="">📝 Ghi chú</a></nav>
+<header class="hero"><div class="k">TOEIC Part 5 · Bài 05</div><h1>Hòa hợp S–V, câu bị động & 5 bước chia động từ</h1><p>Hiểu đơn giản → Lý thuyết gốc → Bẫy đề thi → Tự giảng lại</p></header>
+<main>
+<div class="feyn"><div><b>1</b>Hiểu như trẻ con<br>ví dụ đời thường</div><div><b>2</b>Lý thuyết gốc<br>từ tài liệu Zenlish</div><div><b>3</b>Bẫy & lỗ hổng<br>lỗi hay gặp trong đề</div><div><b>4</b>Tự giảng lại<br>trang 📝 Ghi chú</div></div>
+<div class="card eli5"><div class="box-t">🧒 Hiểu như trẻ con</div>
+<b>Hòa hợp S–V</b> giống <b>đôi giày</b>: chủ ngữ <b>một mình</b> (số ít) thì động từ phải "đi giày -s" (He work<b>s</b>); chủ ngữ <b>nhiều người</b> thì động từ "đi chân trần" (They work).<br>
+<b>Bị động</b>: cái ghế không tự đi được — nó <b>được</b> người phục vụ dời đi. Khi chủ ngữ là thứ <b>bị/được</b> tác động → dùng <b>be + V3</b>.</div>
+
+<h2>1. Sự hòa hợp giữa S và V</h2>
+<p>Trong Part 5, câu hỏi kiểm tra xem bạn xác định đúng chủ ngữ số ít/số nhiều để chia động từ. Đa số danh từ nguyên mẫu là số ít, thêm s/es là số nhiều (cars, pens, boxes). Ngoại lệ: <b>people, men, women, staff</b>… là số nhiều.</p>
+<div class="tw"><table>
+<tr><th>Trường hợp</th><th>Chủ ngữ</th><th>Động từ</th><th>Ví dụ</th></tr>
+<tr><td>Chủ ngữ số ít</td><td>N đếm được số ít, N không đếm được, đại từ số ít (he, she, it, someone, anybody…)</td><td>Số ít (thêm s/es ở HTĐ)</td><td>He works hard every day. Milk is good for our health.</td></tr>
+<tr><td>Chủ ngữ số nhiều</td><td>N số nhiều, đại từ số nhiều (they, we, many, both, several…)</td><td>Số nhiều (không s/es)</td><td>They work as a team.</td></tr>
+<tr><td>Danh từ tập thể (team, staff, family…)</td><td>Chỉ cả nhóm → số ít · Nhấn mạnh từng thành viên → số nhiều</td><td>Tùy nghĩa</td><td>The team <b>is</b> winning. / The team <b>are</b> discussing strategies.</td></tr>
+<tr><td>Đại từ bất định (everyone, someone, nothing, each, either, neither…)</td><td>Luôn số ít</td><td>Số ít</td><td>Everybody wants to succeed.</td></tr>
+<tr><td>Either…or / Neither…nor</td><td>Theo chủ ngữ <b>gần nhất</b></td><td>Theo N gần V</td><td>Either the manager or the employees <b>are</b>… / Neither John nor his friend <b>is</b>…</td></tr>
+<tr><td>N1 + prep + N2 (of, in…)</td><td>Theo <b>N1</b></td><td>Theo N1</td><td>The list of items <b>is</b> on the desk.</td></tr>
+<tr><td>N1 with / together with / as well as N2</td><td>Theo <b>N1</b></td><td>Theo N1</td><td>The CEO, as well as his assistants, <b>is</b> attending.</td></tr>
+<tr><td>Thời gian, tiền, khoảng cách, môn học, tên công ty</td><td>Luôn số ít</td><td>Số ít</td><td>Ten years <b>is</b> a long time. Five dollars <b>is</b> enough.</td></tr>
+</table></div>
+<div class="card fix"><div class="box-t"><span class="add">Bổ sung</span> Hoàn thiện dòng "Electronics / Furnishings" còn trống trong tài liệu</div>
+Danh từ tận cùng bằng <b>-s</b> có 2 nhóm:<br>
+• <b>Luôn số nhiều</b>: furnishings (đồ nội thất), electronics (đồ điện tử), goods, earnings, savings, belongings, premises, surroundings → Electronics <b>are</b> on sale.<br>
+• <b>Số ít dù có -s</b>: news, economics, mathematics, physics → The news <b>is</b> good.<br>
+Thêm: <b>police</b> luôn đi với động từ số nhiều (The police <b>are</b>…); <b>both A and B</b> → số nhiều; <b>each/every + N</b> → số ít.</div>
+<div class="card"><div class="box-t">🧲 Trực quan: "nam châm gần nhất" (either/or, neither/nor)</div>
+<div class="flow"><b class="c n">Neither John</b><b class="c conj">nor</b><b class="c n">his friends</b><span class="arrow">⇢</span><b class="c v">are</b><span class="small">V "hút" theo N đứng sát nó</span></div>
+<div class="small">Còn với N1 of/with/as well as N2: V "bỏ qua" N2, quay về N1:</div>
+<div class="flow"><b class="c n">The list</b><b class="c prep">of</b><span style="opacity:.4"><b class="c n">items</b></span><span class="arrow">⇢</span><b class="c v">is</b></div></div>
+
+<h2>2. Câu bị động</h2>
+<div class="card">
+<div class="box-t">Biến đổi Chủ động → Bị động</div>
+<div class="flow"><b class="c n">The waiter</b><b class="c v">is moving</b><b class="c n">the chairs</b><b class="c g">to the corner</b></div>
+<div class="flow"><span class="arrow">↓ tân ngữ lên làm chủ ngữ</span></div>
+<div class="flow"><b class="c n">The chairs</b><b class="c v">are being moved</b><b class="c g">to the corner</b><b class="c prep">by the waiter</b></div>
+<p class="small">✏️ Tài liệu ghi "The waiter <s>are</s> moving" → đúng là <b>is moving</b> (waiter số ít).</p>
+<b>Công thức: be + Vp2.</b> "be" biến đổi theo thì: HTĐ → is/am/are · QKĐ → was/were · nhóm hoàn thành → <b>been</b> · nhóm tiếp diễn → <b>being</b>.</div>
+<div class="tw"><table>
+<tr><th>Thì</th><th>Chủ động</th><th>Bị động (be + PII)</th></tr>
+<tr><td>Hiện tại đơn</td><td>V0/Vs/es</td><td>is/am/are + PII</td></tr>
+<tr><td>Quá khứ đơn</td><td>V2/Ved</td><td>was/were + PII</td></tr>
+<tr><td>Tương lai đơn</td><td>will + V0</td><td>will be + PII</td></tr>
+<tr><td>Hiện tại tiếp diễn</td><td>is/am/are + V-ing</td><td>is/am/are + <b>being</b> + PII</td></tr>
+<tr><td>Quá khứ tiếp diễn</td><td>was/were + V-ing</td><td>was/were + <b>being</b> + PII</td></tr>
+<tr><td>Tương lai tiếp diễn</td><td>will be + V-ing</td><td>will be + being + PII <span class="small">(hiếm gặp)</span></td></tr>
+<tr><td>Hiện tại hoàn thành</td><td>has/have + PII</td><td>has/have + <b>been</b> + PII</td></tr>
+<tr><td>Quá khứ hoàn thành</td><td>had + PII</td><td>had + <b>been</b> + PII</td></tr>
+<tr><td>Tương lai hoàn thành</td><td>will have + PII</td><td>will have + <b>been</b> + PII</td></tr>
+<tr><td>Modal</td><td>Modal + V0</td><td>Modal + <b>be</b> + PII</td></tr>
+</table></div>
+<div class="card tip"><div class="box-t">💡 Nhận diện chủ động/bị động không cần dịch hết câu</div>
+• Sau V cần chia <b>có tân ngữ</b> (N) → khả năng cao <b>chủ động</b>.<br>
+• Sau V cần chia <b>không có tân ngữ</b> (chỉ có giới từ, trạng từ, dấu chấm) → khả năng cao <b>bị động</b>.<br>
+<span class="add">Bổ sung</span> Ngoại lệ: nội động từ (happen, occur, arrive, rise, remain…) <b>không bao giờ</b> có dạng bị động.</div>
+
+<h2>3. Quy trình 5 bước làm câu chia động từ</h2>
+<div class="fc">
+<div class="node"><b>B1.</b> Câu có mấy mệnh đề? Đã có <b>V chính</b> (chia thì) chưa?<br>• Đã có → V cần chia là V phụ → to V, V-ing…<br>• Chưa có → cần V chính → <b>loại to V, V-ing</b>.</div>
+<div class="node"><b>B2.</b> Tìm dấu hiệu nhận biết thì; câu có 2 mệnh đề → xét hòa hợp về thì.</div>
+<div class="node"><b>B3.</b> Hòa hợp S–V: S số ít → V số ít (Vs/es); S số nhiều → V số nhiều.</div>
+<div class="node"><b>B4.</b> Chủ động hay bị động? Dịch nghĩa S và V. Ví dụ: The report (review) yesterday → báo cáo <i>được</i> đánh giá → <b>was reviewed</b>.</div>
+<div class="node yes"><b>B5.</b> Dịch nghĩa, chọn V theo ngữ cảnh.</div>
+</div>
+<div class="card fix"><div class="box-t">🔬 Làm mẫu</div>
+The new safety guidelines ___ to all staff last week.<br>(A) distributes (B) were distributed (C) will distribute (D) distributing<br>
+B1: chưa có V chính → loại (D). B2: last week → quá khứ → loại (A), (C). B3: guidelines số nhiều → were. B4: hướng dẫn <i>được</i> phát, sau chỗ trống không có tân ngữ → bị động. ⇒ <b>(B)</b>.</div>
+
+<h2>🎯 Luyện nhanh kiểu Part 5</h2><p class="small">Bấm chọn đáp án — giải thích hiện ra ngay. Điểm được lưu để trang Ghi chú tổng hợp.</p>
+<div class="q" data-ans="A"><p>1. The list of approved vendors ___ updated every month.</p><div class="opts"><button data-k="A">(A) is</button><button data-k="B">(B) are</button><button data-k="C">(C) be</button><button data-k="D">(D) being</button></div><div class="exp">✅ <b>Đáp án A.</b> N1 of N2 → chia theo N1 'The list' (số ít) → <b>is</b>.</div></div>
+<div class="q" data-ans="C"><p>2. Neither the manager nor the assistants ___ aware of the schedule change.</p><div class="opts"><button data-k="A">(A) was</button><button data-k="B">(B) is</button><button data-k="C">(C) were</button><button data-k="D">(D) has been</button></div><div class="exp">✅ <b>Đáp án C.</b> Neither…nor → theo chủ ngữ gần nhất 'the assistants' (số nhiều) → <b>were</b>.</div></div>
+<div class="q" data-ans="B"><p>3. Five hundred dollars ___ too much for a one-day training course.</p><div class="opts"><button data-k="A">(A) are</button><button data-k="B">(B) is</button><button data-k="C">(C) were</button><button data-k="D">(D) have been</button></div><div class="exp">✅ <b>Đáp án B.</b> Tiền tệ → luôn số ít → <b>is</b>.</div></div>
+<div class="q" data-ans="B"><p>4. The conference room ___ for the board meeting right now.</p><div class="opts"><button data-k="A">(A) is preparing</button><button data-k="B">(B) is being prepared</button><button data-k="C">(C) prepares</button><button data-k="D">(D) has prepared</button></div><div class="exp">✅ <b>Đáp án B.</b> right now → tiếp diễn; phòng <i>được</i> chuẩn bị, không có tân ngữ → bị động tiếp diễn.</div></div>
+<div class="q" data-ans="B"><p>5. Mr. Ali, together with his colleagues, ___ the trade fair every year.</p><div class="opts"><button data-k="A">(A) attend</button><button data-k="B">(B) attends</button><button data-k="C">(C) attending</button><button data-k="D">(D) are attending</button></div><div class="exp">✅ <b>Đáp án B.</b> N1 together with N2 → theo N1 'Mr. Ali' + every year (HTĐ) → <b>attends</b>.</div></div>
+<div class="q" data-ans="C"><p>6. All applications must ___ by May 1.</p><div class="opts"><button data-k="A">(A) submit</button><button data-k="B">(B) submitted</button><button data-k="C">(C) be submitted</button><button data-k="D">(D) be submitting</button></div><div class="exp">✅ <b>Đáp án C.</b> Đơn <i>được</i> nộp → Modal + be + PII → <b>be submitted</b>.</div></div>
+<div class="scorebar"><span id="score"></span><button class="btn ghost" id="reset">Làm lại</button></div>
+<div class="card tip"><div class="box-t">🧠 Bước 4 Feynman — tự giảng lại</div>Đóng trang này lại, mở <a href="09-ghi-chu-tu-kiem-tra.html">📝 Ghi chú tự kiểm tra</a> và viết lại bằng lời của bạn. Chỗ nào bạn viết bị ngập ngừng = chỗ đó là lỗ hổng, quay lại đọc đúng mục đó.</div>
+</main><footer class="pager"><a href="04-dong-tu-thi.html">← Động từ, 12 thì, hòa hợp thì, câu điều kiện</a><a class="r" href="06-gioi-tu.html">Giới từ & Cụm giới từ →</a></footer><script>
+(function(){
+var pid=document.body.getAttribute('data-pid');
+var qs=document.querySelectorAll('.q');var tot=qs.length,ok=0,done=0;
+var sb=document.getElementById('score');
+function show(){if(sb)sb.textContent='Đúng '+ok+'/'+done+' · tổng '+tot+' câu';}
+function save(){try{localStorage.setItem('p5quiz-'+pid,JSON.stringify({ok:ok,done:done,tot:tot}))}catch(e){}}
+qs.forEach(function(q){q.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
+ if(q.classList.contains('done'))return;q.classList.add('done');done++;var a=q.getAttribute('data-ans');
+ if(b.getAttribute('data-k')===a){b.classList.add('ok');ok++}else{b.classList.add('no');var r=q.querySelector('[data-k="'+a+'"]');if(r)r.classList.add('ok')}
+ show();save();});});});
+var rs=document.getElementById('reset');
+if(rs)rs.addEventListener('click',function(){qs.forEach(function(q){q.classList.remove('done');q.querySelectorAll('button').forEach(function(b){b.classList.remove('ok','no')})});ok=0;done=0;show();});
+show();
+})();
+</script></body></html>
