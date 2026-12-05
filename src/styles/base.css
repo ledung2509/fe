@@ -1,0 +1,171 @@
+/* =========================================================
+   Bảng màu "giấy ấm" — tương phản vừa đủ, không trắng/đen tuyệt đối
+   ========================================================= */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5f1e8;
+  --bg-soft: #efe9dc;
+  --surface: #fcfaf5;
+  --surface-2: #f7f3ea;
+  --ink: #34302a;
+  --ink-strong: #24211c;
+  --mute: #736c61;
+  --line: #e4dccc;
+  --line-strong: #d6ccb8;
+  --shadow: 0 1px 2px rgba(80, 64, 40, 0.05), 0 4px 16px rgba(80, 64, 40, 0.05);
+  --shadow-lg: 0 2px 6px rgba(80, 64, 40, 0.06), 0 12px 32px rgba(80, 64, 40, 0.08);
+
+  /* Màu từ loại — đã giảm độ bão hòa */
+  --n: #4a78ad;
+  --v: #b85a4e;
+  --v-strong: #9b4a42;
+  --adj: #4a8a64;
+  --adv: #b8822f;
+  --prep: #8064ad;
+  --prep-strong: #6a5196;
+  --prep-soft: #a18ccb;
+  --conj: #3a8790;
+  --rel: #ab5c80;
+  --pro: #646eb0;
+  --g: #8a857b;
+
+  /* Khung chú thích */
+  --eli5: #c9962e;
+  --trap: #c2675a;
+  --tip: #4f8f68;
+  --fix: #6472b5;
+
+  --ok: #4b8b63;
+  --no: #c06357;
+
+  --ai-base: #1d1a15;
+  --ai-pct: 85%;
+  --as-pct: 10%;
+  --chip-mix: 13%;
+  --chip-ink-mix: 82%;
+  --radius: 14px;
+  --font: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #1b1a17;
+  --bg-soft: #22201c;
+  --surface: #25231f;
+  --surface-2: #2b2924;
+  --ink: #e3ddd1;
+  --ink-strong: #f1ece2;
+  --mute: #a39b8d;
+  --line: #3a3731;
+  --line-strong: #4a463e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.35);
+
+  --n: #85a9d4;
+  --v: #d9897d;
+  --v-strong: #c97a6f;
+  --adj: #84bb98;
+  --adv: #d8ad66;
+  --prep: #ad97d6;
+  --prep-strong: #8f78bd;
+  --prep-soft: #c3b4e3;
+  --conj: #77b7be;
+  --rel: #d18eab;
+  --pro: #9aa2d8;
+  --g: #aaa498;
+
+  --eli5: #d6ad5a;
+  --trap: #d98a7e;
+  --tip: #82b897;
+  --fix: #97a1d8;
+  --ok: #82b897;
+  --no: #d98a7e;
+
+  --ai-base: #f1ece2;
+  --ai-pct: 50%;
+  --as-pct: 16%;
+  --chip-mix: 20%;
+  --chip-ink-mix: 100%;
+}
+
+/* Tính lại màu nhấn ở mọi phần tử đặt --accent (mỗi bài có một màu riêng) */
+:root,
+[style*='--accent'] {
+  --accent-ink: color-mix(in srgb, var(--accent, #5d6b8a) var(--ai-pct), var(--ai-base));
+  --accent-soft: color-mix(in srgb, var(--accent, #5d6b8a) var(--as-pct), var(--surface));
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 17px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.75;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent, #5d6b8a) 25%, transparent);
+}
+
+a {
+  color: var(--accent-ink);
+  text-decoration-color: color-mix(in srgb, var(--accent-ink) 35%, transparent);
+  text-underline-offset: 3px;
+}
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+b,
+strong {
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--accent, #5d6b8a) 70%, transparent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+textarea,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
